@@ -1,0 +1,28 @@
+# Simulation and synthesis artifacts
+work/
+Transcript
+transcript
+*.log
+*.wlf
+*.mti
+*.mpf
+modelsim.ini
+*.ucdb
+
+# VCS / Synopsys artifacts
+csrc/
+simv*
+*.vcd
+*.fsdb
+*.vpd
+ucli.key
+vc_hdrs.h
+*.svf
+*.pvl
+*.syn
+*.mr
+DVEfiles/
+
+# OS generated files
+.DS_Store
+Thumbs.db
